@@ -1,0 +1,10 @@
+[2026-01-23 15:29:37] development.ERROR: Class "Laravel\Prompts\Prompt" not found {"exception":"[object] (Error(code: 0): Class \"Laravel\\Prompts\\Prompt\" not found at /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/vendor/laravel/framework/src/Illuminate/Console/Concerns/ConfiguresPrompts.php:27)
+[stacktrace]
+#0 /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/vendor/laravel/framework/src/Illuminate/Console/Command.php(177): Illuminate\\Console\\Command->configurePrompts(Object(Symfony\\Component\\Console\\Input\\ArgvInput))
+#1 /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/vendor/symfony/console/Application.php(1106): Illuminate\\Console\\Command->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#2 /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/vendor/symfony/console/Application.php(324): Symfony\\Component\\Console\\Application->doRunCommand(Object(Illuminate\\Foundation\\Console\\PackageDiscoverCommand), Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#3 /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/vendor/symfony/console/Application.php(175): Symfony\\Component\\Console\\Application->doRun(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#4 /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/vendor/laravel/framework/src/Illuminate/Foundation/Console/Kernel.php(201): Symfony\\Component\\Console\\Application->run(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#5 /Users/pradeepkhanal/Downloads/ghumtinepal/project_v10.2/artisan(35): Illuminate\\Foundation\\Console\\Kernel->handle(Object(Symfony\\Component\\Console\\Input\\ArgvInput), Object(Symfony\\Component\\Console\\Output\\ConsoleOutput))
+#6 {main}
+"} 
