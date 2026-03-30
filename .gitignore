@@ -1,4 +1,7 @@
+# Environment and secrets (never commit)
 .env
+.env.*
+!.env.example
 /bootstrap/compiled.php
 .env.*.php
 .env.php
@@ -32,6 +35,14 @@ install.zip
 /nbproject
 /public/app-translations
 public/uploads.zip
-.env
 public/all
+
+# Local / full database dumps (never commit). Versioned updater scripts stay in update/sqlupdates/
+/*.sql
+*_backup.sql
+*backup*.sql
+latest_backup.sql
+shop.sql
+public/demo.sql
+update/public/demo.sql
 
